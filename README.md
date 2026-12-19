@@ -1,1 +1,1 @@
-Temporary store graphics for the Play Console upload. Will be deleted.
+Temporärer Zweig für Store-Grafiken. Kann gelöscht werden.
